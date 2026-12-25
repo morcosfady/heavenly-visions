@@ -668,6 +668,10 @@ document.addEventListener("click",async e=>{
 });
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeSheet()});
 addEventListener("hashchange",()=>window.hvTransition?hvTransition(route):route());
+// Local thumbnails for videos that are still scheduled (YouTube shows a gray placeholder until public)
+const HV_TH=new Set(["x6kOlbtS2oQ"]);
+const hvThFix=(e,bad)=>{const i=e.target;if(!i||i.tagName!=="IMG"||!/(i\.ytimg\.com|img\.youtube\.com)\/vi\//.test(i.src))return;if(!bad&&i.naturalWidth>120)return;const id=(i.src.match(/\/vi\/([^/]+)\//)||[])[1];if(id&&HV_TH.has(id)){e.stopPropagation();i.src="thumbs/"+id+".jpg"}};
+document.addEventListener("load",e=>hvThFix(e,false),true);document.addEventListener("error",e=>hvThFix(e,true),true);
 runIntro();route();
 if(IS_LIVE){const l=document.createElement("link");l.rel="manifest";l.href="manifest.json";document.head.appendChild(l);
   const a=document.createElement("link");a.rel="apple-touch-icon";a.href="icon-180.png";document.head.appendChild(a);
