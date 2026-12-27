@@ -64,6 +64,7 @@ const V=[
   ["2uilnZ8JxyY","Little Girl, Get Up! Jesus Heals Jairus' Daughter","3:16","kg"],
   ["Vn6VINgeC2A","God Gave Me Gifts! The Parable of the Talents","2:33","kg"],
   ["x6kOlbtS2oQ","God Gave Us Our Family! Mary, Martha and Lazarus","2:46","kg"],
+  ["iYYTfSy1erY","The Prodigal Son: His Father Ran to Him!","2:58","kg"],
   ["HZ36rhSFTA4","Jesus Goes to Egypt! The Holy Family's Journey","3:02","kg"],
   ["2euAsQD2wjE","Jesus Is Our Good Shepherd! John 10","2:36","kg"],
  ["G87ffu5aCf8","God's Greatest Gift! John 3:16","2:58","kg"],
@@ -265,7 +266,7 @@ const LV={
 "kg|8.4":["GlIPlCHQqeQ"],
 "kg|S.1":["2uilnZ8JxyY"],
 "kg|S.2":["Vn6VINgeC2A"],
-"kg|5.4":["lrN2Cwo0xWE"],
+"kg|5.4":["iYYTfSy1erY","lrN2Cwo0xWE"],
 "kg|7.1":["apX8Aj9cmkI","XXrEYm55i0c","RzKpf-uI1gA"],
 "kg|8.2":["CMnye7L_E2o"],
 "kg|S.2":["N47YmrfnJYo","Uj3bTGkBdYw"],
@@ -669,7 +670,7 @@ document.addEventListener("click",async e=>{
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeSheet()});
 addEventListener("hashchange",()=>window.hvTransition?hvTransition(route):route());
 // Local thumbnails for videos that are still scheduled (YouTube shows a gray placeholder until public)
-const HV_TH=new Set(["x6kOlbtS2oQ"]);
+const HV_TH=new Set(["x6kOlbtS2oQ","iYYTfSy1erY"]);
 const hvThFix=(e,bad)=>{const i=e.target;if(!i||i.tagName!=="IMG"||!/(i\.ytimg\.com|img\.youtube\.com)\/vi\//.test(i.src))return;if(!bad&&i.naturalWidth>120)return;const id=(i.src.match(/\/vi\/([^/]+)\//)||[])[1];if(id&&HV_TH.has(id)){e.stopPropagation();i.src="thumbs/"+id+".jpg"}};
 document.addEventListener("load",e=>hvThFix(e,false),true);document.addEventListener("error",e=>hvThFix(e,true),true);
 runIntro();route();
