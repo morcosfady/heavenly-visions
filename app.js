@@ -66,6 +66,7 @@ const V=[
   ["x6kOlbtS2oQ","God Gave Us Our Family! Mary, Martha and Lazarus","2:46","kg"],
   ["iYYTfSy1erY","The Prodigal Son: His Father Ran to Him!","2:58","kg"],
   ["gwDVRszbg84","Adam and Eve: The Garden of Eden and God's Promise","3:08","kg"],
+  ["XZ5HioRfBxU","Samuel Hears God! Who Is Calling in the Night?","3:01","kg"],
   ["9ZImvUzRIPM","What Is the Bible? The Best Treasure of All","2:47","kg"],
   ["HZ36rhSFTA4","Jesus Goes to Egypt! The Holy Family's Journey","3:02","kg"],
   ["2euAsQD2wjE","Jesus Is Our Good Shepherd! John 10","2:36","kg"],
@@ -229,7 +230,7 @@ const LV={
 "kg|1.2":["wa0mda2pmQ8"],
 "kg|1.3":["8pMw8PHsdrw"],
 "kg|1.4":["a1fP8nmz2N0"],"kg|1.6":["F4yXR9rMkJ0"],"kg|1.7":["9G4FRIxuNHU"],
-"kg|1.5":["hboXmJYMZEo","rNiY9PFe_3g"],
+"kg|1.5":["XZ5HioRfBxU","hboXmJYMZEo","rNiY9PFe_3g"],
 "kg|2.1":["1yAvInQo6I4","ArIC3kr3um0","_volkElfX1k"],"kg|2.3":["bE9V1XTiRUw"],"kg|2.4":["PvjSVq0RSgA"],"kg|2.8S":["5n_gYjTF5QI"],"kg|2.9":["xa01warkrns"],
 "kg|2.2":["x6kOlbtS2oQ","ZsH9dHvy41U","-ULmTcp3A5s"],
 "kg|2.5":["ALQ2yXi4Yzc"],
@@ -672,7 +673,7 @@ document.addEventListener("click",async e=>{
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeSheet()});
 addEventListener("hashchange",()=>window.hvTransition?hvTransition(route):route());
 // Local thumbnails for videos that are still scheduled (YouTube shows a gray placeholder until public)
-const HV_TH=new Set(["x6kOlbtS2oQ","iYYTfSy1erY","gwDVRszbg84","9ZImvUzRIPM"]);
+const HV_TH=new Set(["x6kOlbtS2oQ","iYYTfSy1erY","gwDVRszbg84","9ZImvUzRIPM","XZ5HioRfBxU"]);
 const hvThFix=(e,bad)=>{const i=e.target;if(!i||i.tagName!=="IMG"||!/(i\.ytimg\.com|img\.youtube\.com)\/vi\//.test(i.src))return;if(!bad&&i.naturalWidth>120)return;const id=(i.src.match(/\/vi\/([^/]+)\//)||[])[1];if(id&&HV_TH.has(id)){e.stopPropagation();i.src="thumbs/"+id+".jpg"}};
 document.addEventListener("load",e=>hvThFix(e,false),true);document.addEventListener("error",e=>hvThFix(e,true),true);
 runIntro();route();
