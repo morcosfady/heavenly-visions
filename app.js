@@ -68,6 +68,7 @@ const V=[
   ["gwDVRszbg84","Adam and Eve: The Garden of Eden and God's Promise","3:08","kg"],
   ["87Oly8jqyMU","Who Were the First Priests? God Gives Us Caregivers","3:00","kg"],
   ["Ltj2FQNYS5M","Saint Abraam, the Friend of the Poor: His Only Shawl","3:02","kg"],
+  ["vcCgh9NSeW4","Who Is the Holy Spirit? A Mystery With 5 Bible Clues","3:13","kg"],
   ["XZ5HioRfBxU","Samuel Hears God! Who Is Calling in the Night?","3:01","kg"],
   ["9ZImvUzRIPM","What Is the Bible? The Best Treasure of All","2:47","kg"],
   ["HZ36rhSFTA4","Jesus Goes to Egypt! The Holy Family's Journey","3:02","kg"],
@@ -273,7 +274,7 @@ const LV={
 "kg|S.2":["Vn6VINgeC2A"],
 "kg|5.4":["iYYTfSy1erY","lrN2Cwo0xWE"],
 "kg|7.1":["gwDVRszbg84","apX8Aj9cmkI","XXrEYm55i0c","RzKpf-uI1gA"],
-"kg|8.2":["CMnye7L_E2o"],
+"kg|8.2":["vcCgh9NSeW4","CMnye7L_E2o"],
 "kg|S.2":["N47YmrfnJYo","Uj3bTGkBdYw"],
 "g1|1.1S":["BHKgrAQCs3A"],
 "g1|1.2":["ArIC3kr3um0","_volkElfX1k"],
@@ -675,7 +676,7 @@ document.addEventListener("click",async e=>{
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeSheet()});
 addEventListener("hashchange",()=>window.hvTransition?hvTransition(route):route());
 // Local thumbnails for videos that are still scheduled (YouTube shows a gray placeholder until public)
-const HV_TH=new Set(["x6kOlbtS2oQ","iYYTfSy1erY","gwDVRszbg84","9ZImvUzRIPM","XZ5HioRfBxU","87Oly8jqyMU","Ltj2FQNYS5M"]);
+const HV_TH=new Set(["x6kOlbtS2oQ","iYYTfSy1erY","gwDVRszbg84","9ZImvUzRIPM","XZ5HioRfBxU","87Oly8jqyMU","Ltj2FQNYS5M","vcCgh9NSeW4"]);
 const hvThFix=(e,bad)=>{const i=e.target;if(!i||i.tagName!=="IMG"||!/(i\.ytimg\.com|img\.youtube\.com)\/vi\//.test(i.src))return;if(!bad&&i.naturalWidth>120)return;const id=(i.src.match(/\/vi\/([^/]+)\//)||[])[1];if(id&&HV_TH.has(id)){e.stopPropagation();i.src="thumbs/"+id+".jpg"}};
 document.addEventListener("load",e=>hvThFix(e,false),true);document.addEventListener("error",e=>hvThFix(e,true),true);
 runIntro();route();
