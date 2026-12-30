@@ -67,6 +67,7 @@ const V=[
   ["iYYTfSy1erY","The Prodigal Son: His Father Ran to Him!","2:58","kg"],
   ["gwDVRszbg84","Adam and Eve: The Garden of Eden and God's Promise","3:08","kg"],
   ["87Oly8jqyMU","Who Were the First Priests? God Gives Us Caregivers","3:00","kg"],
+  ["Ltj2FQNYS5M","Saint Abraam, the Friend of the Poor: His Only Shawl","3:02","kg"],
   ["XZ5HioRfBxU","Samuel Hears God! Who Is Calling in the Night?","3:01","kg"],
   ["9ZImvUzRIPM","What Is the Bible? The Best Treasure of All","2:47","kg"],
   ["HZ36rhSFTA4","Jesus Goes to Egypt! The Holy Family's Journey","3:02","kg"],
@@ -236,7 +237,7 @@ const LV={
 "kg|2.2":["x6kOlbtS2oQ","ZsH9dHvy41U","-ULmTcp3A5s"],
 "kg|2.5":["87Oly8jqyMU","ALQ2yXi4Yzc"],
 "kg|2.6":["9ZImvUzRIPM","hS4Ux62FcJ0"],
-"kg|2.7":["2L2h8Wxv9fo"],
+"kg|2.7":["Ltj2FQNYS5M","2L2h8Wxv9fo"],
 "kg|3.1S":["vzRE8XqBhQk"],
 "kg|3.2":["lr6AXfGeBP0"],
 "kg|3.3":["JWEFSUbJiAM"],
@@ -674,7 +675,7 @@ document.addEventListener("click",async e=>{
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeSheet()});
 addEventListener("hashchange",()=>window.hvTransition?hvTransition(route):route());
 // Local thumbnails for videos that are still scheduled (YouTube shows a gray placeholder until public)
-const HV_TH=new Set(["x6kOlbtS2oQ","iYYTfSy1erY","gwDVRszbg84","9ZImvUzRIPM","XZ5HioRfBxU","87Oly8jqyMU"]);
+const HV_TH=new Set(["x6kOlbtS2oQ","iYYTfSy1erY","gwDVRszbg84","9ZImvUzRIPM","XZ5HioRfBxU","87Oly8jqyMU","Ltj2FQNYS5M"]);
 const hvThFix=(e,bad)=>{const i=e.target;if(!i||i.tagName!=="IMG"||!/(i\.ytimg\.com|img\.youtube\.com)\/vi\//.test(i.src))return;if(!bad&&i.naturalWidth>120)return;const id=(i.src.match(/\/vi\/([^/]+)\//)||[])[1];if(id&&HV_TH.has(id)){e.stopPropagation();i.src="thumbs/"+id+".jpg"}};
 document.addEventListener("load",e=>hvThFix(e,false),true);document.addEventListener("error",e=>hvThFix(e,true),true);
 runIntro();route();
