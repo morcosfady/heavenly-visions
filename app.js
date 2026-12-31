@@ -69,6 +69,10 @@ const V=[
   ["87Oly8jqyMU","Who Were the First Priests? God Gives Us Caregivers","3:00","kg"],
   ["Ltj2FQNYS5M","Saint Abraam, the Friend of the Poor: His Only Shawl","3:02","kg"],
   ["vcCgh9NSeW4","Who Is the Holy Spirit? A Mystery With 5 Bible Clues","3:13","kg"],
+  ["OKdl3nH1dhg","He Said No to the King! Saint George and Happy Nayrouz","3:04","kg"],
+  ["ohiWa9c4JLs","Why Did Jesus Die for Us? The Holy Week Day by Day","3:12","kg"],
+  ["wSwvgxPQ0r8","The Tomb Is Empty! Jesus Is Risen","2:59","kg"],
+  ["UDLXYTOcFcg","One God or Three? The Holy Spirit and Pentecost","3:09","kg"],
   ["XZ5HioRfBxU","Samuel Hears God! Who Is Calling in the Night?","3:01","kg"],
   ["9ZImvUzRIPM","What Is the Bible? The Best Treasure of All","2:47","kg"],
   ["HZ36rhSFTA4","Jesus Goes to Egypt! The Holy Family's Journey","3:02","kg"],
@@ -197,6 +201,9 @@ function topbar(title,ic,sub,back="home",chips){
 
 /* ================= MEDIA ================= */
 const sec=id=>SECTIONS.find(s=>s.id===id);
+// Season lessons scheduled months ahead: hidden until their YouTube publish time, then they show first by themselves
+const HV_ON={"ohiWa9c4JLs":"2027-04-24T07:00:00-05:00","wSwvgxPQ0r8":"2027-05-02T07:00:00-05:00","UDLXYTOcFcg":"2027-06-19T07:00:00-05:00"};
+for(let i=V.length-1;i>=0;i--)if(HV_ON[V[i][0]]&&Date.parse(HV_ON[V[i][0]])>Date.now())V.splice(i,1);
 const inSec=id=>V.filter(v=>v[3]===id);
 function rowHTML(v,showSec){const s=sec(v[3]);
   return `<button class="row" data-v="${v[0]}"><span class="thumb">${s.ic}<img src="https://i.ytimg.com/vi/${v[0]}/mqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="dur">${v[2]}</span></span>
@@ -229,7 +236,7 @@ const LV={
 "prek|6.3":["7fVngbW80HY","ZDRMmShq1jg","cjRS8Zs58Dk"],
 "prek|7.2":["el-9WkiWryU","duAYMBpBRe8"],
 "prek|7.6":["sRSsgo4-D0o"],
-"kg|1.1":["BHKgrAQCs3A"],
+"kg|1.1":["OKdl3nH1dhg","BHKgrAQCs3A"],
 "kg|1.2":["wa0mda2pmQ8"],
 "kg|1.3":["8pMw8PHsdrw"],
 "kg|1.4":["a1fP8nmz2N0"],"kg|1.6":["F4yXR9rMkJ0"],"kg|1.7":["9G4FRIxuNHU"],
@@ -248,9 +255,9 @@ const LV={
 "kg|3.7":["hRv3WwbE7sM","ghpnx_TAW58"],
 "kg|3.8":["VdkJAU68t2M"],
 "kg|3.9":["48f2_Xv5n-8"],
-"kg|4.1S":["6ZfefQb5R6U","Do41H2mzad8"],
-"kg|4.2S":["ZH6C0fpF_Vc"],
-"kg|4.3S":["CMnye7L_E2o"],
+"kg|4.1S":["ohiWa9c4JLs","6ZfefQb5R6U","Do41H2mzad8"],
+"kg|4.2S":["wSwvgxPQ0r8","ZH6C0fpF_Vc"],
+"kg|4.3S":["UDLXYTOcFcg","CMnye7L_E2o"],
 "kg|4.4":["ADIAOLen6Mc"],
 "kg|4.5":["G87ffu5aCf8"],
 "kg|4.6":["2euAsQD2wjE"],
@@ -675,7 +682,7 @@ document.addEventListener("click",async e=>{
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeSheet()});
 addEventListener("hashchange",()=>window.hvTransition?hvTransition(route):route());
 // Local thumbnails for videos that are still scheduled (YouTube shows a gray placeholder until public)
-const HV_TH=new Set(["x6kOlbtS2oQ","iYYTfSy1erY","gwDVRszbg84","9ZImvUzRIPM","XZ5HioRfBxU","87Oly8jqyMU","Ltj2FQNYS5M","vcCgh9NSeW4"]);
+const HV_TH=new Set(["x6kOlbtS2oQ","iYYTfSy1erY","gwDVRszbg84","9ZImvUzRIPM","XZ5HioRfBxU","87Oly8jqyMU","Ltj2FQNYS5M","vcCgh9NSeW4","OKdl3nH1dhg","ohiWa9c4JLs","wSwvgxPQ0r8","UDLXYTOcFcg"]);
 const hvThFix=(e,bad)=>{const i=e.target;if(!i||i.tagName!=="IMG"||!/(i\.ytimg\.com|img\.youtube\.com)\/vi\//.test(i.src))return;if(!bad&&i.naturalWidth>120)return;const id=(i.src.match(/\/vi\/([^/]+)\//)||[])[1];if(id&&HV_TH.has(id)){e.stopPropagation();i.src="thumbs/"+id+".jpg"}};
 document.addEventListener("load",e=>hvThFix(e,false),true);document.addEventListener("error",e=>hvThFix(e,true),true);
 runIntro();route();
