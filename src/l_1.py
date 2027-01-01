@@ -104,7 +104,7 @@ D['g16']=dict(name='G1 1.6 The Mountain Jumped?!',font='titan',fs=0.92,paper='wo
     T(5,'fa'); K(5,'three','3 DAYS','And',size=170,s='tick'); K(5,'shovels','NO SHOVELS!','He',size=130,s='dig'); K(5,'fast','FAST...','and',size=150,s='bell'); K(5,'pray','AND PRAY!',size=160,s='voicebell')
     T(6,'ma'); B(6,'Do','b2','she',cx=0.50,cy=0.08,s='harp'); K(6,'water','A MAN WITH WATER?',size=100,s='waterdrop')
     T(7,'si'); K(7,'one','ONLY ONE EYE','He',size=124,s='pop'); K(7,'poor','POOR','He',size=150,s='shh'); K(7,'shoes','HE FIXED SHOES','And',size=116,s='knock'); K(7,'saint','A SECRET SAINT!',size=120,s='found')
-    T(8,'ev'); K(8,'one','ON ONE SIDE','with',size=120,s='gallop',cx=0.30); K(8,'other','ON THE OTHER SIDE','Simon',size=84,s='crowd',cx=0.70); K(8,'pray','LET US PRAY!',size=140,s='bell',dy=-430)
+    T(8,'ev'); K(8,'one','ON ONE SIDE','with',size=120,s='gallop',cx=0.30); K(8,'other','ON THE OTHER SIDE','Simon',size=84,s='crowd',cx=0.70); K(8,'pray','LET US PRAY!',size=116,s='bell',dy=46)
     T(9,'up'); K(9,'Lord','LORD, HAVE MERCY!','And',size=108,s='voicebell'); K(9,'rumble','RUMBLE!','The',size=190,s='rumble'); K(9,'sun','THE SUN UNDER IT!',size=100,s='fanfare')
     T(10,'th'); K(10,'Up','UP!','And',size=190,s='rumble',dy=-420); K(10,'Boom','BOOM!','Three',size=210,s='thunder'); K(10,'Three','3 TIMES!','Stop',size=170,s='thud'); K(10,'Stop','STOP! STOP!','shouted',size=150,s='boing'); B(10,'Your','b3',cx=0.68,cy=0.66,s='fanfare')
     T(11,'go'); K(11,'gold','NO GOLD!','No',size=150,s='coins',cx=0.66); K(11,'churches','FIX THE CHURCHES','And',size=100,s='churchbell',cx=0.66); K(11,'gone','WHERE IS SIMON?','He',size=104,s='mystery',cx=0.66); K(11,'God','ONLY FOR GOD',size=116,s='voicebell',cx=0.66)""")

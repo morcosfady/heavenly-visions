@@ -4,7 +4,7 @@ D['g51']=dict(name='G1 5.1 73 Books in One',font='carter',fs=1.0,paper='scroll',
  shots=R11,ititle=('73 Books in One?!','The parts of the Bible'),otitle=('Open the Book','God is talking to you'),ibg='s2a1',obg='s11a1',
  labels={'ha':('A secret trick','🖐️','orange'),'li':('A whole library!','📚','green'),'tw':('Two big parts','📖','blue'),'la':('1. The Law','⛰️','brown'),'hi':('2. History','👑','purple'),'po':('3. Poetry','🎵','blue'),'pr':('4 and 5. Prophets','⭐','navy',54),'go':('The four Gospels','✨','orange',54),'le':('Acts and letters','✉️','red',54),'re':('Revelation','☁️','blue'),'lm':('Like a lamp','🪔','orange')},
  bubs={'b1':('Somebody wonderful is coming!','brown',46,'r')},
- bar=['⛰️','👑','🎵','⭐','⭐'],barc='green',
+ bar=['⛰️','👑','🎻','⭐','⭐'],barc='green',
  q=('What is the Bible like?','📚'),qw='What',opts=[('One small story','📄','One'),('A phone book','☎️','phone'),('A whole library','📚','library')],ok='A whole library!',
  verse='Your word is a lamp to my feet, and a light to my path.',vref='Psalm 119:105',vrw='Psalm',vsky=((12,54,38),(60,120,80),(255,220,140)),vemo=('📖','🪔','⭐','🖐️'),hot=['word','lamp','light'],cap=CAPS['forest'],
  gfx="""
@@ -14,7 +14,7 @@ D['g51']=dict(name='G1 5.1 73 Books in One',font='carter',fs=1.0,paper='scroll',
     T(4,'la'); BAR(4,1,'one'); K(4,'Law','THE LAW!','Moses',size=170,s='thud'); K(4,'world','THE WORLD','and',size=140,s='chime'); K(4,'Ten','10 COMMANDMENTS',size=104,s='bell')
     T(5,'hi'); BAR(5,2,'two'); K(5,'Kings','KINGS!','and',size=160,s='fanfare'); K(5,'heroes','HEROES!','and',size=150,s='fanfare'); K(5,'battles','BATTLES!','Here',size=140,s='gallop'); K(5,'David','DAVID AND GOLIATH','and',size=90,s='thud'); K(5,'brave','QUEEN ESTHER!',size=116,s='chime')
     T(6,'po'); BAR(6,3,'three'); K(6,'Songs','SONGS!','and',size=170,s='harp'); K(6,'wise','WISE WORDS','King',size=136,s='ding'); K(6,'psalms','THE PSALMS!','We',size=136,s='harp'); K(6,'today','TODAY!',size=170,s='fanfare')
-    T(7,'pr'); BAR(7,5,'prophets'); K(7,'prophets','THE PROPHETS!','They',size=124,s='bell'); B(7,'Somebody','b1','Long',cx=0.45,cy=0.12,s='mystery'); K(7,'Long','LONG, LONG BEFORE!',size=92,s='tick')
+    T(7,'pr'); BAR(7,5,'prophets'); K(7,'prophets','THE PROPHETS!','They',size=124,s='bell'); B(7,'Somebody','b1','Long',cx=0.58,cy=0.085,s='mystery'); K(7,'Long','LONG, LONG BEFORE!',size=92,s='tick')
     T(8,'go'); K(8,'Matthew','MATTHEW','Mark',size=150,s='pop'); K(8,'Mark','MARK','Luke',size=170,s='pop'); K(8,'Luke','LUKE','and',size=170,s='pop'); K(8,'John','AND JOHN!','They',size=150,s='pop'); K(8,'Jesus','ALL ABOUT JESUS!',size=104,s='voicebell')
     T(9,'le'); K(9,'began','THE CHURCH BEGAN!','Then',size=96,s='churchbell'); K(9,'letters','LETTERS!','Saint',size=150,s='ink'); K(9,'you','FOR YOU, TOO!',size=130,s='ding')
     T(10,'re'); K(10,'Revelation','REVELATION','Saint',size=130,s='bell'); K(10,'heaven','HE SAW HEAVEN!','And',size=116,s='shimmer'); K(10,'back','JESUS IS COMING BACK!',size=82,s='fanfare')
@@ -34,8 +34,8 @@ D['g52']=dict(name='G1 5.2 It Did Not Burn',font='lilita',fs=1.04,paper='ribbon'
     T(6,'or'); K(6,'violin','A VIOLIN','One',size=140,s='harp'); K(6,'trumpet','A TRUMPET','But',size=136,s='toot'); K(6,'conductor','ONE CONDUCTOR','and',size=108,s='ding'); K(6,'song','ONE BEAUTIFUL SONG!',size=86,s='fanfare')
     T(7,'fi'); K(7,'burn','BURN IT?!','They',size=150,s='mystery'); K(7,'fire','INTO THE FIRE!','But',size=120,s='flames'); K(7,'nobody','NOBODY COULD STOP IT!','Today',size=82,s='fanfare'); K(7,'house','IN EVERY HOUSE!',size=110,s='chime')
     T(8,'po'); K(8,'power','POWER!','When',size=180,s='thunder'); K(8,'brave','BRAVE!','When',size=170,s='fanfare'); K(8,'hug','A HUG!','When',size=170,s='harp'); K(8,'way','THE WAY BACK',size=124,s='chime')
-    T(9,'to'); K(9,'dream','A BAD DREAM!','He',size=124,s='mystery'); B(9,'The','b1','Whom',cx=0.45,cy=0.12,s='pageturn'); K(9,'smiled','TONY SMILED',size=130,s='lullaby')
-    T(10,'go'); K(10,'stands','WE STAND UP','We',size=130,s='bell'); K(10,'quiet','SO QUIET...','because',size=136,s='shh'); K(10,'talking','GOD IS TALKING TO US!',size=82,s='voicebell')
+    T(9,'to'); K(9,'dream','A BAD DREAM!','He',size=124,s='mystery'); B(9,'The','b1','Whom',cx=0.56,cy=0.11,s='pageturn'); K(9,'smiled','TONY SMILED',size=130,s='lullaby')
+    T(10,'go'); K(10,'stands','WE STAND UP','We',size=96,s='bell',cx=0.35); K(10,'quiet','SO QUIET...','because',size=100,s='shh',cx=0.35); K(10,'talking','GOD IS TALKING TO US!',size=62,s='voicebell',cx=0.35)
     T(11,'sh'); K(11,'where','WHERE IS IT?','Dont',size=130,s='mystery'); K(11,'sleep','ZZZ...','Put',size=170,s='lullaby'); K(11,'bed','NEXT TO YOUR BED!','One',size=98,s='ding'); K(11,'night','EVERY NIGHT!',size=136,s='pageturn')""")
 D['g53']=dict(name="G1 5.3 Why Didn't It Grow",font='baloo',fs=1.02,paper='leaf',ink=(40,90,30),deep=(40,80,24),edge=(216,246,140),tcol='green',grad=((255,255,255),(236,255,190),(160,220,80)),tc=[(70,140,50),(150,96,50),(255,214,110)],tr4=['leafs','blobs','dots','heart'],trs={6:'sunray',9:'flip',10:'drip'},seed=5303,
  shots=R11,ititle=("Why Didn't It Grow?!",'The farmer and the seeds'),otitle=('Be a Good Ground','Listen, keep it, do it'),ibg='s6a1',obg='s11a1',
@@ -46,7 +46,7 @@ D['g53']=dict(name="G1 5.3 Why Didn't It Grow",font='baloo',fs=1.02,paper='leaf'
  gfx="""
     T(1,'se'); K(1,'tiny','SO TINY!','It',size=160,s='pop'); K(1,'plant','A WHOLE PLANT!','So',size=116,s='found'); K(1,'why',"WHY DIDN'T THEY GROW?",'Lets',size=80,s='mystery')
     T(2,'bo'); K(2,'boat','IN A BOAT','and',size=150,s='sea'); K(2,'story','A STORY!','A',size=160,s='ding'); K(2,'farmer','A FARMER',size=150,s='steps')
-    T(3,'ro'); K(3,'Whoosh','WHOOSH!','Some',size=190,s='rustle'); K(3,'road','THE HARD ROAD','Peck',size=116,s='knock'); BAR(3,1,'road'); K(3,'Peck','PECK! PECK! PECK!','The',size=104,s='click'); K(3,'up','ALL GONE!',size=150,s='birds')
+    T(3,'ro'); K(3,'Whoosh','WHOOSH!','Some',size=130,s='rustle',cx=0.70,dy=-300); K(3,'road','THE HARD ROAD','Peck',size=84,s='knock',cx=0.70,dy=-300); BAR(3,1,'road'); K(3,'Peck','PECK! PECK! PECK!','The',size=84,s='click',cx=0.70,dy=-300); K(3,'up','ALL GONE!',size=130,s='birds',cx=0.70,dy=-300)
     T(4,'rk'); BAR(4,2,'rocks'); K(4,'fast','SO FAST!','But',size=160,s='boing'); K(4,'roots','NO ROOTS!','And',size=150,s='mystery'); K(4,'dried','DRY!','Oh',size=180,s='flames'); K(4,'Oh','OH, NO!',size=180,s='sadnote')
     T(5,'th'); BAR(5,3,'thorns'); K(5,'grow','IT TRIED TO GROW','But',size=100,s='creak'); K(5,'faster','FASTER!','and',size=160,s='rustle'); K(5,'breathe','NO AIR!',size=170,s='sadnote')
     T(6,'go'); BAR(6,4,'ground'); K(6,'grew','THEY GREW!','And',size=150,s='chime'); K(6,'grew','AND GREW!','One',n=1,size=160,s='chime'); K(6,'hundred','100!','The',size=220,s='fanfare'); K(6,'happy','SO HAPPY!',size=150,s='crowd')
@@ -55,7 +55,7 @@ D['g53']=dict(name="G1 5.3 Why Didn't It Grow",font='baloo',fs=1.02,paper='leaf'
     T(9,'gi'); B(9,'Yes','b1','But',cx=0.60,cy=0.12,s='pop'); K(9,'give','I GIVE UP','And',size=150,s='sadnote'); K(9,'busy','SO BUSY!','with',size=150,s='tick'); K(9,'games','GAMES! SCREENS!','that',size=104,s='click'); K(9,'forget','I FORGET HIM',size=124,s='sadnote')
     T(10,'ma'); K(10,'listens','IT LISTENS','It',size=140,s='bell'); K(10,'remembers','IT REMEMBERS','And',size=116,s='ding'); K(10,'does','IT DOES IT!','Marina',size=140,s='fanfare'); K(10,'umbrella','HER UMBRELLA!',size=116,s='rain')
     T(11,'fr'); K(11,'fruit','FRUIT!','So',size=190,s='fanfare'); K(11,'Listen','LISTEN','keep',size=160,s='bell'); K(11,'keep','KEEP IT','and',size=160,s='harp'); K(11,'do','DO IT!',size=190,s='fanfare')""")
-D['g54']=dict(name='G1 5.4 The Golden Rule',font='luckiest',fs=0.96,paper='puff',ink=WH,deep=(150,50,40),edge=(255,232,130),tcol='red',grad=((255,255,255),(255,246,170),(255,206,40)),tc=[(240,110,90),(255,214,70),(90,180,230)],tr4=['dots','sunray','blocks','bubbles'],trs={3:'heart',5:'star',8:'swirl'},seed=5404,
+D['g54']=dict(name='G1 5.4 The Golden Rule',font='luckiest',fs=0.96,paper='puff',ink=(150,50,30),deep=(150,50,40),edge=(255,232,130),tcol='red',grad=((255,255,255),(255,246,170),(255,206,40)),tc=[(240,110,90),(255,214,70),(90,180,230)],tr4=['dots','sunray','blocks','bubbles'],trs={3:'heart',5:'star',8:'swirl'},seed=5404,
  shots=R11,ititle=('The Golden Rule?!','Jesus on the mountain'),otitle=('Be Kind First','Today is your mission'),ibg='s2a1',obg='s8a1',
  labels={'ru':('One rule','📏','orange'),'mo':('On the mountain','⛰️','green',54),'bl':('Blessed are...','💛','orange'),'bi':('Look at the birds!','🐦','blue',54),'go':('The golden rule','⭐','orange',54),'ho':('How does it work?','🍪','purple',54),'ky':('Kyrillos','🏖️','red'),'hi':('Hi!','👋','green'),'fi':('Be nice first!','😊','blue'),'ma':('Like a map','🗺️','brown'),'mi':('Your mission','🎯','red')},
  bubs={'b1':('Do you want to build with me?','red',48,'l')},

@@ -136,7 +136,7 @@ L['g76']=[(.65,"The tables are full! Chicken, and grapes, and a cake, as tall as
 (.55,"\"There is still room!\" said the servant. \"Then go out again,\" said the man. \"I want my house to be full!\""),
 (.55,"Do you know who the man is? He is God! And the feast is heaven. He invites everybody! And every Sunday, He invites you to His table, too."),
 (.6,"So, no excuses! Not, \"I'm tired.\" Not, \"I want to play.\" And call somebody else, too! Is there a child, who always sits alone? Invite him!"),
-(.75,"It's quiz time! What did the first friends say? Yes, we are coming? Can we bring a cake? Or sorry, we are busy? Yes! They were too busy!"),
+(.75,"It's quiz time! What did the first friends say? We are coming? Can we bring a cake? Or sorry, we are busy? Yes! They were too busy!"),
 (.55,"Let's say our memory verse. Blessed is he who shall eat bread in the kingdom of God! Luke fourteen, verse fifteen."),
 (.5,"Let's pray. Dear God, thank You for inviting me to Your feast. I say yes! I want to come. And help me to bring my friends. Amen.")]
 L['gs1']=[(.65,"Ding dong! Who is at the door? Everybody is running! The house is clean. The table is ready. The most special guest is coming! Who is it?"),

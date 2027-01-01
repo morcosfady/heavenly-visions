@@ -1,1 +1,1 @@
-for v in $@; do cd /root/$v; [ -f VDONE ] && continue; python3 voice.py > voice.log 2>&1; python3 slow.py > /dev/null 2>&1; python3 words.py > words.log 2>&1; touch VDONE; done
+for v in $@; do cd /root/$v; [ -f VDONE ] && continue; python3 voice.py > voice.log 2>&1; python3 slow.py > /dev/null 2>&1; python3 words.py > words.log 2>&1; touch VDONE; [ -f APPROVED ] && { L=$(grep -l "D\['$v'\]" /root/g1/l_*.py | head -1); python3 $L $v >/dev/null 2>&1; echo "$v $(cat APPROVED)" >> /root/g1/todo; }; done

@@ -12,17 +12,17 @@ D['g31']=dict(name='G1 3.1S Jonah Try Again',font='slackey',fs=0.84,paper='comic
     T(3,'se'); K(3,'again','AGAIN!','Jonah',size=160,s='bell'); K(3,'second','A SECOND CHANCE!','And',size=104,s='fanfare'); K(3,'yes','YES!',size=200,s='ding')
     T(4,'ni'); K(4,'huge','HUGE!','You',size=190,s='thud'); K(4,'three','3 DAYS TO WALK IT!','But',size=98,s='steps'); K(4,'forgot','THEY FORGOT GOD',size=106,s='sadnote')
     T(5,'fo'); K(5,'Forty','40 DAYS!','Only',size=170,s='bell'); K(5,'fall','CRASH!','Uhoh',size=180,s='crash'); K(5,'Uhoh','UH-OH!','Will',size=170,s='mystery')
-    T(6,'so'); K(6,'believed','THEY BELIEVED GOD!','We',size=98,s='voicebell'); B(6,'We','b1','they',cx=0.50,cy=0.10,s='chime'); K(6,'fast','FAST...','and',size=150,s='bell'); K(6,'pray','AND PRAY!',size=150,s='voicebell')
+    T(6,'so'); K(6,'believed','THEY BELIEVED GOD!','We',size=84,s='voicebell',dy=44); B(6,'We','b1','they',cx=0.50,cy=0.10,s='chime'); K(6,'fast','FAST...','and',size=100,s='bell',dy=44); K(6,'pray','AND PRAY!',size=100,s='voicebell',dy=44)
     T(7,'ki'); K(7,'throne','NO THRONE','He',size=136,s='thud'); K(7,'robe','NO ROYAL ROBE','and',size=110,s='shawl'); B(7,'God','b2',cx=0.24,cy=0.22,s='harp')
     T(8,'sa'); K(8,'hearts','GOD SAW THEIR HEARTS','He',size=86,s='harp'); K(8,'forgave','FORGIVEN!','all',size=150,s='voicebell'); K(8,'saved','SAVED!',size=190,s='fanfare'); CFT(8,'saved',cy=0.85)
     T(9,'fa'); K(9,'special','A SPECIAL FAST','every',size=112,s='churchbell'); K(9,'three','ONLY 3 DAYS!','Just',size=124,s='tick'); K(9,'Jonah','LIKE JONAH!',size=130,s='splash')
-    T(10,'cu'); K(10,'stones','FULL OF STONES','there',size=108,s='thud'); K(10,'no','NO ROOM!','When',size=150,s='knock'); K(10,'room','ROOM FOR GOD!',n=1,size=124,s='waterdrop')
+    T(10,'cu'); K(10,'stones','FULL OF STONES','there',size=96,s='thud',dy=44); K(10,'no','NO ROOM!','When',size=110,s='knock',dy=44); K(10,'room','ROOM FOR GOD!',n=1,size=100,s='waterdrop',dy=44)
     T(11,'yo'); K(11,'candy','NO CANDY?','Or',size=140,s='crunch'); K(11,'games','NO GAMES?','And',size=140,s='pop'); K(11,'pray','PRAY','and',size=170,s='bell'); K(11,'kind','AND BE KIND!',size=130,s='chime')""")
 D['g32']=dict(name='G1 3.2 Who Does What',font='rammetto',fs=0.82,paper='ribbon',ink=WH,deep=(90,14,30),edge=(255,214,120),tcol='red',grad=((255,255,255),(255,236,180),(240,190,80)),tc=[(140,24,44),(240,190,90),(255,246,226)],tr4=['curt','wings','star','leafs'],trs={3:'flip',8:'sunray',10:'heart'},seed=3202,
  shots=R11,ititle=('Who Does What?!','The people who serve the church'),otitle=('God Needs Every One of Us','You have a job, too'),ibg='s6a1',obg='s10a1',
  labels={'sh':('Everybody has a job','⛵','blue',50),'ch':('The chanters','🎶','orange'),'re':('The readers','📖','green'),'de':('The deacon','🕯️','red'),'an':('Like the angels','👼','blue'),'ab':('Abouna','❤️','red'),'vi':('He visits you','🏠','green'),'bi':('The bishop','🐑','purple'),'ho':('How?','🕊️','orange'),'yo':('And you!','🫵','blue'),'pr':('Say hello!','👋','orange')},
  bubs={'b1':('Hello!','red',70,'l')},
- bar=['🎶','📖','🕯️','✝️','🐑'],barc='red',
+ bar=['🔔','📖','🕯️','✝️','🐑'],barc='red',
  q=('Who takes care of many churches?','⛪',66),qw='Who',opts=[('The chanter','🎶','chanter'),('The reader','📖','reader'),('The bishop','🐑','bishop')],ok='The bishop!',
  verse='Likewise, deacons must be reverent.',vref='1 Timothy 3:8',vrw='First',vsky=((90,14,30),(180,80,60),(255,220,150)),vemo=('⛪','🕯️','📖','❤️'),hot=['deacons','reverent'],cap=CAPS['wine'],
  gfx="""
@@ -82,7 +82,7 @@ D['g35']=dict(name='G1 3.5 Water From a Rock',font='fredoka',fs=1.04,paper='clay
  gfx="""
     T(1,'ho'); K(1,'hot','SO HOT!','Sand',size=170,s='flames'); K(1,'Sand','SAND... SAND...','Your',size=116,s='rustle'); K(1,'rock','ONE BIG ROCK','Can',size=124,s='thud'); K(1,'drink','DRINK A ROCK?!','Today',size=116,s='boing')
     T(2,'wa'); K(2,'map','NO MAP!','and',size=160,s='pop'); K(2,'signs','NO SIGNS!','So',size=150,s='pop'); K(2,'where','WHERE TO GO?',size=124,s='mystery')
-    T(3,'cl'); K(3,'cloud','A GIANT CLOUD!','Follow',size=116,s='wings'); K(3,'Follow','FOLLOW IT!','It',size=150,s='steps'); K(3,'umbrella','LIKE AN UMBRELLA',size=100,s='pop')
+    T(3,'cl'); K(3,'cloud','A GIANT CLOUD!','Follow',size=92,s='wings',dy=50); K(3,'Follow','FOLLOW IT!','It',size=100,s='steps',dy=50); K(3,'umbrella','LIKE AN UMBRELLA',size=86,s='pop',dy=50)
     T(4,'fi'); K(4,'fire','A PILLAR OF FIRE!','It',size=100,s='flames'); K(4,'nightlight','A NIGHT-LIGHT!','so',size=112,s='chime'); K(4,'never','GOD NEVER LEFT THEM','Not',size=86,s='voicebell')
     T(5,'th'); K(5,'drop','NOT ONE DROP!','We',size=124,s='waterdrop'); K(5,'thirsty','SO THIRSTY!','they',size=136,s='sadnote'); K(5,'angry','ANGRY!','Why',size=170,s='rumble')
     T(6,'pr'); K(6,'shout',"HE DIDN'T SHOUT",'He',size=104,s='shh'); B(6,'Lord','b1','That',cx=0.50,cy=0.10,s='harp'); K(6,'know','TALK TO GOD!',size=124,s='voicebell')
@@ -108,7 +108,7 @@ D['g36']=dict(name='G1 3.6 But Mom Said No',font='mochiypop',fs=0.94,paper='cray
     T(8,'te'); K(8,'ten','10 RULES!','And',size=160,s='bell'); K(8,'honor','HONOR YOUR FATHER','and',size=94,s='voicebell'); K(8,'mother','AND YOUR MOTHER!',size=98,s='voicebell')
     T(9,'ho'); K(9,'precious','YOU ARE PRECIOUS!','So',size=100,s='chime'); K(9,'shout','NO SHOUTING','I',size=124,s='shh'); K(9,'roll','NO EYE ROLLING','I',size=112,s='boing'); K(9,'first','THE FIRST TIME!',size=110,s='fanfare')
     T(10,'je'); K(10,'Jesus','EVEN JESUS!','When',size=140,s='voicebell'); K(10,'listened','HE LISTENED','and',size=130,s='harp'); K(10,'helped','HE HELPED AT HOME!',size=92,s='knock')
-    T(11,'ge'); K(11,'game','A GAME!','When',size=170,s='fanfare'); B(11,'Yes','b4','And',cx=0.30,cy=0.20,s='pop'); K(11,'run','RUN!','Then',size=190,s='run'); K(11,'smile','WATCH THEM SMILE!',size=98,s='chime')""")
+    T(11,'ge'); K(11,'game','A GAME!','When',size=170,s='fanfare'); B(11,'Yes','b4','And',cx=0.64,cy=0.12,s='pop'); K(11,'run','RUN!','Then',size=190,s='run'); K(11,'smile','WATCH THEM SMILE!',size=98,s='chime')""")
 D['g37']=dict(name='G1 3.7 No Sword No Problem',font='bungee',fs=0.74,paper='comic',lbl=(255,248,220),ink=(150,40,10),deep=(20,24,40),edge=(255,170,40),tcol='orange',grad=((255,255,255),(255,232,120),(255,150,20)),tc=[(20,110,130),(255,140,30),(255,226,110)],tr4=['zoom','flip','blocks','blobs'],trs={7:'sunray',6:'dots',9:'star'},seed=3707,
  shots=R11,ititle=('No Sword?! No Problem!','Samson and the lion'),otitle=('God Is My Strength','Use your gift to help'),ibg='s4a1',obg='s7a1',
  labels={'ro':('Roar!','🦁','red'),'an':('An angel came','👼','blue'),'ha':('Never cut it!','💇','brown'),'li':('The lion!','🦁','orange'),'st':('So strong!','💪','red'),'ho':('Bzzz!','🐝','orange'),'ho2':('How?','❓','purple'),'wh':('Why?','🛡️','teal'),'gi':('Your gift','🎁','blue'),'mo':('Monica','👧','red'),'sm':('Feel small?','💛','orange')},
@@ -123,11 +123,11 @@ D['g37']=dict(name='G1 3.7 No Sword No Problem',font='bungee',fs=0.74,paper='com
     T(5,'st'); K(5,'strong','SO STRONG!','he',size=150,s='thud'); K(5,'bare','WITH BARE HANDS!','The',size=100,s='fanfare'); K(5,'nothing','LA LA LA...',size=150,s='steps')
     T(6,'ho'); K(6,'Bzzz','BZZZ!','Whats',size=200,s='rustle'); K(6,'Bees','BEES!','There',size=190,s='boing'); K(6,'Mmm','MMM! HONEY!',size=150,s='chime')
     T(7,'ho2','How'); K(7,'muscles','MUSCLES?','Did',size=150,s='thud'); K(7,'spinach','SPINACH?!','No',size=150,s='crunch'); K(7,'God','IT WAS GOD!','God',size=150,s='voicebell'); K(7,'strength','GOD GAVE IT',size=140,s='fanfare')
-    T(8,'wh'); K(8,'help','TO HELP THEM!','Not',size=130,s='fanfare'); K(8,'show','NOT TO SHOW OFF!',size=100,s='pop')
+    T(8,'wh'); K(8,'help','TO HELP THEM!','Not',size=96,s='fanfare',dy=52); K(8,'show','NOT TO SHOW OFF!',size=84,s='pop',dy=52)
     T(9,'gi'); K(9,'run','YOU RUN FAST?','Maybe',size=110,s='run'); K(9,'sing','YOU SING?','or',size=140,s='harp'); K(9,'draw','YOU DRAW?','Maybe',size=140,s='scribble'); K(9,'laugh','YOU ARE FUNNY?','That',size=104,s='boing'); K(9,'gift','A GIFT FROM GOD!',size=100,s='voicebell')
     T(10,'mo'); K(10,'tallest','THE TALLEST!','When',size=130,s='boing'); K(10,'dog','WOOF!','she',size=180,s='woof'); B(10,'Dont','b2',cx=0.28,cy=0.22,s='chime')
     T(11,'sm'); K(11,'help','SHE HELPED!','And',size=140,s='fanfare'); K(11,'small','SMALL?','remember',size=150,s='pop'); K(11,'weak','WEAK?','remember',size=160,s='sadnote'); K(11,'God','GOD IS WITH YOU!',size=104,s='voicebell')""")
-D['g38']=dict(name='G1 3.8 Tabitha Wake Up',font='grandstander',fs=1.02,paper='scallop',ink=WH,deep=(90,40,60),edge=(255,226,160),tcol='pink',grad=((255,255,255),(255,240,214),(255,206,140)),tc=[(200,110,140),(120,160,210),(255,232,190)],tr4=['heart','cloud','crayon','star'],trs={8:'bloom',4:'curt',10:'sunray'},seed=3808,
+D['g38']=dict(name='G1 3.8 Tabitha Wake Up',font='grandstander',fs=1.02,paper='scallop',ink=(60,40,110),deep=(90,40,60),edge=(255,226,160),tcol='pink',grad=((255,255,255),(255,240,214),(255,206,140)),tc=[(200,110,140),(120,160,210),(255,232,190)],tr4=['heart','cloud','crayon','star'],trs={8:'bloom',4:'curt',10:'sunray'},seed=3808,
  shots=R11,ititle=('Tabitha, Wake Up!','The lady with the needle'),otitle=('Hands That Help','Who needs you today?'),ibg='s2a1',obg='s9a1',
  labels={'sn':('Who is it for?','🧵','navy'),'ta':('Tabitha','🌊','blue'),'cl':('Clothes for the poor','🧥','red',50),'si':('Very sick','💧','purple'),'ru':('Call Saint Peter!','🏃','orange',54),'sh':('Look!','👗','pink'),'pr':('Peter prayed','🙏','blue'),'ar':('Arise!','✨','orange'),'al':('Alive!','🎉','red'),'je':('It was Jesus!','❤️','orange'),'yo':('Two hands','✋','pink')},
  bubs={'b1':('She made this for me!','pink',50,'l')},
@@ -161,7 +161,7 @@ D['g39']=dict(name='G1 3.9 A City With No Rules',font='paytone',fs=0.92,paper='w
     T(6,'ch'); BAR(6,4,'church'); K(6,'Jesus','ABOUT JESUS','And',size=130,s='churchbell'); K(6,'love','THEY LOVE US!',size=124,s='harp')
     T(7,'je'); K(7,'job','A BIG JOB!','So',size=140,s='bell'); K(7,'Jesus','FOR JESUS!','And',size=150,s='voicebell'); K(7,'sees','HE SEES IT!',size=136,s='shimmer')
     T(8,'no'); K(8,'important','VERY IMPORTANT!','If',size=108,s='bell'); K(8,'no','SAY NO!','And',size=180,s='thud'); K(8,'tell','TELL MOM OR DAD!',size=100,s='ding')
-    T(9,'an'); K(9,'Tweet','TWEET!','Everybody',size=190,s='toot'); K(9,'Everybody','EVERYBODY OUT!','Andrew',size=108,s='crowd'); B(9,'Just','b1',cx=0.24,cy=0.22,s='mystery')
+    T(9,'an'); K(9,'Tweet','TWEET!','Everybody',size=190,s='toot'); K(9,'Everybody','EVERYBODY OUT!','Andrew',size=108,s='crowd'); B(9,'Just','b1',cx=0.60,cy=0.20,s='mystery')
     T(10,'un'); K(10,'out','HE GOT OUT','And',size=136,s='waterdrop'); K(10,'boom','BOOM!','Thunder',size=220,s='thunder'); K(10,'clouds','DARK CLOUDS!','Thank',size=124,s='rumble'); B(10,'Thank','b2',cx=0.48,cy=0.10,s='chime')
     T(11,'we'); K(11,'listener','A GREAT LISTENER!','At',size=98,s='fanfare'); K(11,'home','HOME','At',size=160,s='pop'); K(11,'school','SCHOOL','On',size=150,s='pop'); K(11,'street','THE STREET','And',size=130,s='pop'); K(11,'church','CHURCH','And',size=150,s='churchbell'); K(11,'thank','SAY THANK YOU!',size=112,s='voicebell')""")
 run(D)

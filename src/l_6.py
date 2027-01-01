@@ -1,6 +1,6 @@
 import sys; sys.path.insert(0,'/root/g1'); from kit2 import *
 D={}
-D['g63']=dict(name='G1 6.3 It Was Just Water',font='dynapuff',fs=0.96,paper='scallop',ink=WH,deep=(84,16,40),edge=(255,220,130),tcol='red',grad=((255,255,255),(255,240,190),(255,200,80)),tc=[(130,30,60),(255,214,120),(110,130,60)],tr4=['curt','drip','flip','dots'],trs={4:'heart',7:'swirl',9:'sunray'},seed=6301,
+D['g63']=dict(name='G1 6.3 It Was Just Water',font='dynapuff',fs=0.96,paper='scallop',ink=(110,24,50),deep=(84,16,40),edge=(255,220,130),tcol='red',grad=((255,255,255),(255,240,190),(255,200,80)),tc=[(130,30,60),(255,214,120),(110,130,60)],tr4=['curt','drip','flip','dots'],trs={4:'heart',7:'swirl',9:'sunray'},seed=6301,
  shots=R11,ititle=('It Was Just Water?!','The wedding in Cana'),otitle=('Do What He Says','Tell Jesus when you are empty'),ibg='s2a1',obg='s9a1',
  labels={'ja':('Six stone jars','🏺','brown'),'we':('The wedding','💍','red'),'em':('Oh no!','😟','purple'),'ma':('Saint Mary sees','💙','blue'),'do':('Do it!','👉','orange'),'fi':('To the top!','💧','blue'),'wa':('What? Water?!','😳','green'),'be':('The best wine!','🍷','red'),'mi':('The first miracle','✨','orange',54),'bl':('The greatest gift','❤️','red',54),'te':('Tell Jesus','🙏','blue')},
  bubs={'b1':('They have no wine.','blue',54,'r'),'b2':('Mmm!','purple',70,'r')},

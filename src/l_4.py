@@ -33,15 +33,15 @@ D['g42']=dict(name='G1 4.2 Bugs for Breakfast',font='ranchers',fs=1.1,paper='com
     T(6,'tu'); K(6,'stop','STOP!','And',size=210,s='toot'); K(6,'around','TURN AROUND!','If',size=124,s='zip'); K(6,'wrong','THE WRONG WAY','you',size=112,s='mystery'); K(6,'God','WALK TO GOD!',size=130,s='fanfare')
     T(7,'ri'); K(7,'sorry','SORRY, GOD','And',size=140,s='harp'); K(7,'Splash','SPLASH!','They',size=200,s='splash'); K(7,'clean','CLEAN!','and',size=170,s='sparkle'); K(7,'new','AND NEW!',size=170,s='chime')
     T(8,'no'); K(8,'King','THE KING?','No',size=150,s='mystery'); K(8,'No','NO!','said',size=210,s='pop'); K(8,'greater','SOMEBODY GREATER!','I',size=96,s='fanfare'); K(8,'shoes','NOT EVEN HIS SHOES',size=92,s='harp')
-    T(9,'la'); B(9,'Look','b1','The',cx=0.24,cy=0.22,s='bell'); K(9,'Lamb','THE LAMB OF GOD!','It',size=102,s='voicebell'); K(9,'Jesus','JESUS!',size=200,s='fanfare')
+    T(9,'la'); B(9,'Look','b1','The',cx=0.50,cy=0.16,s='bell'); K(9,'Lamb','THE LAMB OF GOD!','It',size=102,s='voicebell'); K(9,'Jesus','JESUS!',size=200,s='fanfare')
     T(10,'ni'); K(10,'kind','WAS I KIND?','Did',size=130,s='chime'); K(10,'truth','DID I TELL THE TRUTH?','And',size=82,s='ding'); K(10,'sorry','SORRY','and',size=160,s='harp'); K(10,'thank','THANK YOU!',size=150,s='voicebell')
     T(11,'su'); K(11,'pray','WE PRAY','We',size=150,s='churchbell'); K(11,'bath','A BATH!','and',size=160,s='splash'); K(11,'clothes','NICE CLOTHES!','And',size=120,s='zip'); K(11,'hearts','AND OUR HEARTS!',size=108,s='fanfare')""")
-D['g43']=dict(name='G1 4.3 Born Again',font='dynapuff',fs=0.94,paper='scallop',ink=WH,deep=(30,80,130),edge=(255,226,150),tcol='blue',grad=((255,255,255),(226,244,255),(150,206,250)),tc=[(120,180,226),(255,255,255),(200,50,60)],tr4=['bubbles','wings','heart','cloud'],trs={5:'sunray',6:'drip',10:'star'},seed=4303,
+D['g43']=dict(name='G1 4.3 Born Again',font='dynapuff',fs=0.94,paper='scallop',ink=(30,70,120),deep=(30,80,130),edge=(255,226,150),tcol='blue',grad=((255,255,255),(226,244,255),(150,206,250)),tc=[(120,180,226),(255,255,255),(200,50,60)],tr4=['bubbles','wings','heart','cloud'],trs={5:'sunray',6:'drip',10:'star'},seed=4303,
  shots=R11,ititle=('Born Again?!','The day of baptism'),otitle=('You Are a Child of God','Thank You for my baptism'),ibg='s2a1',obg='s10a1',
  labels={'ba':('Baby Youstina','👶','pink'),'fa':('Sunday morning','☀️','orange'),'wa':('The holy water','💧','blue'),'no':('No!','✋','red'),'ye':('Yes!','☀️','orange'),'on':('One, two, three!','💦','teal',54),'ne':('Brand new!','✨','blue'),'oi':('The holy oil','💛','orange'),'ey':('Eyes, ears, hands','👀','green',54),'wh':('White as snow','🤍','red'),'yo':('You, too!','📷','purple')},
  bubs={'b1':('I believe, too!','blue',56,'r')},
- bar=['1','2','3'],barc='blue',
- q=('How many times does Abouna put the baby in the water?','💧',48),qw='How',opts=[('One time','1️⃣','One'),('Ten times','🔟','Ten'),('Three times','3️⃣','three')],ok='Three times!',
+ bar=['☁️','✝️','🕊️'],barc='blue',
+ q=('How many times in the water?','💧',68),qw='How',opts=[('One time','1️⃣','One'),('Ten times','🔟','Ten'),('Three times','3️⃣','three')],ok='Three times!',
  verse='Arise and be baptized, and wash away your sins.',vref='Acts 22:16',vrw='Acts',vsky=((30,80,130),(110,180,230),(246,250,255)),vemo=('💧','👶','🕊️','❤️'),hot=['baptized','wash'],cap=CAPS['white'],
  gfx="""
     T(1,'ba'); K(1,'Shh','SHH!','A',size=200,s='shh'); K(1,'biggest','THE BIGGEST DAY!','Today',n=0,size=108,s='fanfare'); K(1,'Born','BORN AGAIN?!','How',size=140,s='mystery')
@@ -74,7 +74,7 @@ D['g44']=dict(name='G1 4.4 Why So Heavy',font='paytone',fs=0.92,paper='stone',lb
     T(9,'je'); K(9,'cross','HE DIED FOR US','and',size=116,s='bell'); K(9,'rose','HE ROSE AGAIN!','He',size=116,s='fanfare'); K(9,'all','ALL OUR STONES',size=114,s='voicebell')
     T(10,'ni'); K(10,'six','YOU ARE 6!','Soon',size=150,s='pop'); K(10,'Soon','SOON!','And',size=170,s='ding'); K(10,'night','TELL JESUS','And',size=140,s='harp'); B(10,'Im','b3',cx=0.40,cy=0.12,s='chime')
     T(11,'re'); K(11,'new','A NEW CHOCOLATE!','He',size=100,s='chime'); K(11,'sorry','SORRY!','And',size=170,s='harp'); K(11,'really','HE REALLY DID IT!',size=98,s='scribble')""")
-D['g45']=dict(name='G1 4.5 Where Is Number 100',font='cherrybomb',fs=1.0,paper='puff',ink=WH,deep=(20,34,80),edge=(255,226,150),tcol='navy',grad=((255,255,255),(255,244,210),(255,210,120)),tc=[(40,60,130),(250,246,236),(120,180,90)],tr4=['cloud','dots','leafs','curt'],trs={9:'star',5:'zoom',10:'sunray'},seed=4505,
+D['g45']=dict(name='G1 4.5 Where Is Number 100',font='cherrybomb',fs=1.0,paper='puff',ink=(30,80,60),deep=(20,34,80),edge=(255,226,150),tcol='navy',grad=((255,255,255),(255,244,210),(255,210,120)),tc=[(40,60,130),(250,246,236),(120,180,90)],tr4=['cloud','dots','leafs','curt'],trs={9:'star',5:'zoom',10:'sunray'},seed=4505,
  shots=R11,ititle=('Where Is Number 100?!','The good shepherd'),otitle=('He Knows Your Name','Jesus, my shepherd'),ibg='s2a1',obg='s9a1',
  labels={'co':('97, 98, 99...','🐑','orange'),'ma':('Marcos','🧔','green'),'pl':('Green grass','🌿','green'),'na':('Psst!','🤫','purple'),'al':('All alone','😟','brown'),'ni':('So dark','🌙','navy'),'ou':('He ran out!','🏮','orange'),'li':('Listen...','👂','blue'),'fo':('He found him!','🎉','orange'),'je':('The good shepherd','✨','blue',54),'yo':('You are His','💛','pink')},
  bubs={'b1':('Come with me!','purple',58,'l'),'b2':('Foufou! Foufou!','green',58,'l')},
@@ -88,7 +88,7 @@ D['g45']=dict(name='G1 4.5 Where Is Number 100',font='cherrybomb',fs=1.0,paper='
     T(5,'al'); K(5,'fun','FUN!','But',size=190,s='boing'); K(5,'grass','NO GRASS','And',size=150,s='pop'); K(5,'water','NO WATER','And',size=150,s='pop'); K(5,'Byebye','BYE-BYE!','Foufou',size=160,s='run'); K(5,'alone','ALL ALONE',size=150,s='sadnote')
     T(6,'ni'); K(6,'cold','BRRR!','Baa',size=180,s='coldwind2'); K(6,'Baa','BAA!','cried',size=200,s='baa'); K(6,'nobody','NOBODY ANSWERED','He',size=102,s='crickets'); K(6,'cried','HE CRIED',n=1,size=150,s='waterdrop')
     T(7,'ou'); K(7,'Ninetynine','99!','Where',size=200,s='mystery'); K(7,'No','NO!','He',size=210,s='thud'); K(7,'lantern','HIS LANTERN!','and',size=130,s='click'); K(7,'ran','HE RAN OUT!',size=136,s='run')
-    T(8,'li'); K(8,'hills','OVER THE HILLS','Through',size=112,s='steps'); K(8,'thorns','THROUGH THE THORNS','Foufou',size=90,s='rustle'); B(8,'Foufou','b2','And',cx=0.46,cy=0.10,s='bell'); K(8,'Baa','BAA.',size=170,s='baa')
+    T(8,'li'); K(8,'hills','OVER THE HILLS','Through',size=112,s='steps'); K(8,'thorns','THROUGH THE THORNS','Foufou',size=90,s='rustle'); B(8,'Foufou','b2','And',cx=0.38,cy=0.22,s='bell'); K(8,'Baa','BAA.',size=170,s='baa')
     T(9,'fo'); K(9,'found','FOUND!','Marcos',size=190,s='fanfare'); K(9,'angry','NOT ANGRY!','He',size=140,s='harp'); K(9,'kissed','A KISS!','and',size=160,s='pop'); K(9,'sang','LA LA LA!','And',size=150,s='harp'); K(9,'party','A BIG PARTY!',size=136,s='crowd')
     T(10,'je'); K(10,'good','THE GOOD SHEPHERD','He',size=92,s='voicebell'); K(10,'name','HE KNOWS YOUR NAME','He',size=90,s='harp'); K(10,'find','HE WILL FIND YOU!',size=100,s='fanfare')
     T(11,'yo'); K(11,'biggest','NOT THE BIGGEST?','or',size=102,s='pop'); K(11,'smartest','NOT THE SMARTEST?','He',size=94,s='pop'); K(11,'loves','HE LOVES YOU!','because',size=130,s='harp'); K(11,'His','YOU ARE HIS.',size=136,s='voicebell')""")
