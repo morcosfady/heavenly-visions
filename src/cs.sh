@@ -1,0 +1,1 @@
+for v in $@; do cd /root/$v; f=$(ls PreK*.mp4); ffmpeg -y -loglevel error -i "$f" -vf "fps=1/3.2,scale=400:-1,tile=7x7" -frames:v 1 -q:v 5 chk/full.jpg; ffprobe -v error -show_entries format=duration,bit_rate -of csv=p=0 "$f"; ffmpeg -hide_banner -nostats -i "$f" -af ebur128=peak=true -f null - 2>&1 | grep -E "I:|Peak:" | tail -2 | tr '\n' ' '; done

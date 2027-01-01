@@ -1,0 +1,5 @@
+GRADE 1 state notes (read after any restart)
+- True lesson list: 5.1 parts of Bible, 5.2 inspired, 5.3 sower, 5.4 Sermon on Mount, 6.1S Paul, 6.2S Twelve apostles/Pentecost (Matt 28:19), 6.3 Cana (Luke 22:19), 6.4 Red Sea (Ex 15:1), 6.5 David+Goliath (1Sam 17:45), 6.6 Love enemies/Pachomius (Matt 5:44), 7.1 holy days Passover+Pentecost (1Cor 5:7), 7.2 Sabbath heal (Mark 3:4), 7.3 7 feasts (Ps 32:11), 7.4 Liturgy (Ps 122:1), 7.5 Korban (1Cor 10:17), 7.6 Great feast (Luke 14:15), S.1 house blessing (John 15:5), S.2 Demetrius (1Cor 14:33), S.3 gathered (Matt 18:20)
+- files: tN scripts, rN prompts, l_N configs, /root/pk/m_gN.py music. checks: chkw.py (words), chkq.py (quiz/verse), fixs.py, clean.py, st.sh (stills), chk.sh (finished). todo -> master.sh renders.
+- Flow accounts used: u/1 and u/2 at limit (205 prompts each), now u/4 heavenlyvisions25.
+- 17:35 Jan1: picks done g51-g62 (g62 s7 to redo: square in Jerusalem, lighter people). u/4 also at limit. Redo list waiting for a fresh account: g45 s5a1 s11a1 s6a1, g42 s10a1, g35 s4a1, g14 s11a1 s14a1, g39 T1, g62 s7a1. m_g4, m_g5, l_5 written. pts.py gXX = still points for st.sh
