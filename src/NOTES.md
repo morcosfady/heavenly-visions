@@ -10,3 +10,6 @@ GRADE 1 state notes (read after any restart)
 - 23:05 g27 requeued (lighter baby s11); 2.8-2.10 good
 - 2.7, 2.11S good
 - 3.1S done. kit regex fixed for 2-row verses. g32 requeued (gray rug). onehue.py recolors rainbow bedding
+- 3.2, 3.3 done+saved F:
+- 3.4, 3.5 done+saved F:
+- 3.7 done+saved F:; g36 requeued (word gap). kit gap + pk.sh limiter added to fin.sh
