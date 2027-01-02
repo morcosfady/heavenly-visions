@@ -13,3 +13,11 @@ GRADE 1 state notes (read after any restart)
 - 3.2, 3.3 done+saved F:
 - 3.4, 3.5 done+saved F:
 - 3.7 done+saved F:; g36 requeued (word gap). kit gap + pk.sh limiter added to fin.sh
+- 3.6, 3.8 done+saved F:
+- 3.9, 4.1S done+saved F:
+- 4.2, 4.3 done+saved F:
+- 4.4 done+saved F:; g45 requeued (s3 flipped, label was on face). g54 s3,s9 moved down. NOTE st.sh still names hide the label: check heads top-left with down.py
+- 4.5, 4.6 done+saved F:
+- 5.1, 5.2 done+saved F:
+- 5.3, 5.4 done+saved F:
+- 6.1S, 6.2S done. ALL 40 lessons with pictures finished. Voices for 13 others keep running. Waiting on Flow answer.
