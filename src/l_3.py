@@ -83,7 +83,7 @@ D['g35']=dict(name='G1 3.5 Water From a Rock',font='fredoka',fs=1.04,paper='clay
     T(1,'ho'); K(1,'hot','SO HOT!','Sand',size=170,s='flames'); K(1,'Sand','SAND... SAND...','Your',size=116,s='rustle'); K(1,'rock','ONE BIG ROCK','Can',size=124,s='thud'); K(1,'drink','DRINK A ROCK?!','Today',size=116,s='boing')
     T(2,'wa'); K(2,'map','NO MAP!','and',size=160,s='pop'); K(2,'signs','NO SIGNS!','So',size=150,s='pop'); K(2,'where','WHERE TO GO?',size=124,s='mystery')
     T(3,'cl'); K(3,'cloud','A GIANT CLOUD!','Follow',size=92,s='wings',dy=50); K(3,'Follow','FOLLOW IT!','It',size=100,s='steps',dy=50); K(3,'umbrella','LIKE AN UMBRELLA',size=86,s='pop',dy=50)
-    T(4,'fi'); K(4,'fire','A PILLAR OF FIRE!','It',size=100,s='flames'); K(4,'nightlight','A NIGHT-LIGHT!','so',size=112,s='chime'); K(4,'never','GOD NEVER LEFT THEM','Not',size=86,s='voicebell')
+    T(4,'fi'); K(4,'fire','A PILLAR OF FIRE!','It',size=74,s='flames',cx=0.34,dy=40); K(4,'nightlight','A NIGHT-LIGHT!','so',size=74,s='chime',cx=0.34,dy=40); K(4,'never','GOD NEVER LEFT THEM','Not',size=74,s='voicebell',cx=0.34,dy=40)
     T(5,'th'); K(5,'drop','NOT ONE DROP!','We',size=124,s='waterdrop'); K(5,'thirsty','SO THIRSTY!','they',size=136,s='sadnote'); K(5,'angry','ANGRY!','Why',size=170,s='rumble')
     T(6,'pr'); K(6,'shout',"HE DIDN'T SHOUT",'He',size=104,s='shh'); B(6,'Lord','b1','That',cx=0.50,cy=0.10,s='harp'); K(6,'know','TALK TO GOD!',size=124,s='voicebell')
     T(7,'ro'); K(7,'staff','YOUR STAFF','and',size=130,s='knock'); K(7,'Hit','HIT THE ROCK','and',size=124,s='thud'); K(7,'Water','WATER?!','From',n=1,size=180,s='mystery')
