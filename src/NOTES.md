@@ -3,3 +3,10 @@ GRADE 1 state notes (read after any restart)
 - files: tN scripts, rN prompts, l_N configs, /root/pk/m_gN.py music. checks: chkw.py (words), chkq.py (quiz/verse), fixs.py, clean.py, st.sh (stills), chk.sh (finished). todo -> master.sh renders.
 - Flow accounts used: u/1 and u/2 at limit (205 prompts each), now u/4 heavenlyvisions25.
 - 17:35 Jan1: picks done g51-g62 (g62 s7 to redo: square in Jerusalem, lighter people). u/4 also at limit. Redo list waiting for a fresh account: g45 s5a1 s11a1 s6a1, g42 s10a1, g35 s4a1, g14 s11a1 s14a1, g39 T1, g62 s7a1. m_g4, m_g5, l_5 written. pts.py gXX = still points for st.sh
+- 17:55: layouts checked with fake timing (fake.py+pts.py+st.sh) for all g18..g61; /root/gXX/APPROVED = auto build after voice (vq.sh). Waiting for pictures: names.txt (g35 g42 g45 g62) + g14 redo + g39 thumb + g63.. gs3 (prompts gk8.json, commit 82cdcc5dd780c71fe1fbe1f2139fa411a4fdfed8)
+- 18:15: all 40 lessons with pictures have APPROVED. 13 wait for Flow (auto mode blocked more Flow prompts after 'unusual activity' on u/0; asked Fady).
+- 20:05 env restarted once; master must be started with HF_HUB_OFFLINE=1: cd /root/g1; HF_HUB_OFFLINE=1 nohup setsid bash master.sh >> master.log &  | delivered to F: 1.1S-1.8, 2.1, 2.2. rev.sh/out.sh/ww.sh helpers
+- 21:35 delivered to F: through 2.6
+- 23:05 g27 requeued (lighter baby s11); 2.8-2.10 good
+- 2.7, 2.11S good
+- 3.1S done. kit regex fixed for 2-row verses. g32 requeued (gray rug). onehue.py recolors rainbow bedding
